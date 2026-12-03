@@ -614,37 +614,46 @@ footer{
 
 </main>
 
-<audio id="simranAudio" loop preload="none">
-    <source src="Waheguru Simran.mp3" type="audio/mpeg">
-</audio>
-
-<button id="simranBtn" onclick="toggleSimran()">🪔 Simran ON</button>
+<p class="gurbani" style="text-align:center; margin-top:30px;">
+ਜਪੁਜੀ ਸਾਹਿਬ ਸਾਨੂੰ ਸੱਚ ਦੀ ਰਾਹ ਦਿਖਾਉਂਦਾ ਹੈ।<br>
+ਹਰ ਪਉੜੀ ਸਾਡੇ ਅੰਦਰ ਦੀ ਸੋਚ ਨੂੰ ਬਦਲਦੀ ਹੈ।<br>
+ਰੋਜ਼ ਜਪੁਜੀ ਸਾਹਿਬ ਦਾ ਪਾਠ ਅਤੇ ਅਰਥ ਸਮਝਣਾ ਸਾਡੇ ਜੀਵਨ ਨੂੰ ਰੋਸ਼ਨ ਕਰ ਸਕਦਾ ਹੈ।
+</p>
 
 <footer>
-    🙏 ਵਾਹਿਗੁਰੂ ਜੀ ਕਾ ਖਾਲਸਾ | ਵਾਹਿਗੁਰੂ ਜੀ ਕੀ ਫਤਹਿ
-    <br>
-    © 2026 Gurbani Vichar | All Rights Reserved
+<h3>🙏 ਵਾਹਿਗੁਰੂ ਜੀ ਕਾ ਖਾਲਸਾ, ਵਾਹਿਗੁਰੂ ਜੀ ਕੀ ਫਤਹਿ।</h3>
 </footer>
+   <div class="waheguru-float">ੴ Waheguru</div>
 
-<script>
-function toggleSimran(){
-    const audio=document.getElementById("simranAudio");
-    const btn=document.getElementById("simranBtn");
+<style>
 
-    if(audio.paused){
-        audio.play().then(function(){
-            btn.innerHTML="🔇 Simran OFF";
-        }).catch(function(){
-            alert("Simran start karan lai dubara button press karo.");
-        });
-    }else{
-        audio.pause();
-        btn.innerHTML="🪔 Simran ON";
-    }
+.waheguru-float{
+position:fixed;
+bottom:20px;
+left:20px;
+font-size:22px;
+color:#d4a017;
+font-weight:bold;
+animation:floatmove 6s ease-in-out infinite;
+opacity:0.8;
 }
-</script>
-<script src="https://cdn.botpress.cloud/webchat/v3.6/inject.js"></script>
+
+@keyframes floatmove{
+0%{transform:translateY(0);}
+50%{transform:translateY(-15px);}
+100%{transform:translateY(0);}
+}
+
+</style>
+
+<div class="post-nav">
+  <a href="japji-sahib-part-9.html">← Previous</a>
+  <a href="index.html">Home</a>
+  <a href="japji-sahib-salok.html">Next →</a>
+</div>
+
+  <script src="https://cdn.botpress.cloud/webchat/v3.6/inject.js"></script>
   <script src="https://files.bpcontent.cloud/2026/04/01/12/20260401125123-PS1IQCQR.js" defer></script>
  <script src="simran.js"></script>
 </body>
-</html>
+ </html>                                           
